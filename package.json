@@ -1,0 +1,12 @@
+{
+  "name": "my-webapp",
+  "version": "1.0.0",
+  "homepage": "http://caihong-shiji.github.io/weidianying",
+  "scripts": {
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
+  },
+  "dependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}
